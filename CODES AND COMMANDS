@@ -1,0 +1,66 @@
+NAME: MUHAMMAD BALAJ CHEEMA
+REG # BCSP-253022
+Submitted to: SIR MOEEZ JAVED 
+INTRODUCTION TO INFORMATION SECURITY AND FORENSIC LAB
+KALI-LINUX
+ASSIGNMENT
+COMMANDS:
+$ cd Desktop
+ 
+
+$ pwd
+ 
+$ ls
+ 
+$ ping
+ 
+$ ping google.com
+ 
+$ sudo 
+ 
+$ nano
+ 
+$ mkdir
+ 
+
+Walkthrough Task
+Step 1:
+cat > auth.log <<'EOF'
+ 
+Step 2:
+cat > walkthrough.py <<'PY'
+ 
+
+TO Make the script executable and run it:
+ chmod +x walkthrough.py 
+python3 walkthrough.py
+ 
+Step 3:
+who
+ 
+w
+ 
+
+
+
+last -a | head -n 10
+ 
+Step 4:
+sudo chown root:root 
+auth.log sudo chmod 600 auth.log 
+ls -l auth.log
+ 
+sudo chown $(whoami) auth.log
+sha256sum auth.log > auth.log.sha256 
+cat auth.log.sha256
+ 
+
+sudo iptables -A INPUT -s 192.168.1.100 -j DROP
+ 
+sudo apt upgrade
+
+
+sudo iptables -L -n -v --line-numbers
+ 
+sudo iptables -D INPUT 3
+ 
